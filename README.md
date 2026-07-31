@@ -168,7 +168,3 @@ Possible next steps, without changing the current basic project, are:
 - include normal resistor and capacitor tolerances;
 - compare the LM741 with a newer op-amp;
 - study a second-order filter after the first-order design is fully understood.
-
-## License
-
-This repository keeps its existing GNU Affero General Public License v3. See `LICENSE` for details.
