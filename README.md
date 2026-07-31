@@ -156,10 +156,6 @@ To view this in LTspice, run `LPF_RC_Sweep.sp` or `HPF_RC_Sweep.sp` and plot `dB
 - A real circuit is affected by resistor and capacitor tolerances, op-amp bandwidth, noise, loading, and supply quality.
 - The output is inverted because both circuits use an inverting op-amp arrangement.
 
-## A short interview explanation
-
-> I simulated first-order active low-pass and high-pass filters in LTspice using an LM741 with a ±12 V supply. I selected 10 kΩ resistors and a 10 nF capacitor, giving a theoretical cutoff of about 1.59 kHz. The resistor ratio gives a passband gain magnitude of one, or 0 dB. I used AC sweeps to confirm the −3 dB cutoff and the expected 20 dB-per-decade first-order response. I also stepped the capacitor through 4.7 nF, 10 nF, and 22 nF to show that increasing RC lowers the cutoff frequency.
-
 ## Future scope
 
 Possible next steps, without changing the current basic project, are:
@@ -168,3 +164,4 @@ Possible next steps, without changing the current basic project, are:
 - include normal resistor and capacitor tolerances;
 - compare the LM741 with a newer op-amp;
 - study a second-order filter after the first-order design is fully understood.
+
