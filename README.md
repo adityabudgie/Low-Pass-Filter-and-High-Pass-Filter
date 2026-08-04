@@ -2,8 +2,6 @@
 
 This is a basic simulation project for first-order active low-pass and high-pass filters. Both circuits use an LM741 op-amp, a resistor-capacitor network, and a ±12 V supply. AC analysis is used to study voltage gain, cutoff frequency, frequency response, and the effect of changing the capacitor value.
 
-The project intentionally stays at first-order filter level. It is meant to show the fundamentals clearly rather than claim an advanced filter design.
-
 ## Circuit summary
 
 | Filter | Topology | Nominal values | Passband gain | Calculated cutoff |
